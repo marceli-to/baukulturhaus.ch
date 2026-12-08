@@ -45,6 +45,11 @@
       <div class="grid grid-cols-2">
         <div class="col-span-2 lg:col-span-1 lg:order-1 mb-20 [&_a:hover]:decoration-1 [&_a:hover]:underline [&_a]:underline-offset-4">
           {{ contact_information:address }}
+          {{ if contact_information:rental }}
+            <div class="mt-20">
+              {{ contact_information:rental }}
+            </div>
+          {{ /if }}
         </div>
         <div class="col-span-1 lg:col-span-2 lg:order-3">
           <nav>

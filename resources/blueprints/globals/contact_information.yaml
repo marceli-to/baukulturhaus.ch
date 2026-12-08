@@ -20,6 +20,21 @@ tabs:
               instructions: 'Adresse, Telefon, E-Mail'
               instructions_position: below
           -
+            handle: rental
+            field:
+              buttons:
+                - removeformat
+                - anchor
+              toolbar_mode: floating
+              remove_empty_nodes: false
+              link_collections:
+                - pages
+              container: assets
+              type: bard
+              display: Vermietung
+              instructions: 'Kontaktangaben Vermietung (Fusszeile)'
+              instructions_position: below
+          -
             handle: google_maps_url
             field:
               type: text
